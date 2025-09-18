@@ -1,0 +1,9 @@
+{
+  "css.validate": false,
+  
+  "tailwindCSS.emmetCompletions": true,
+  "css.lint.unknownAtRules": "ignore",
+  "editor.quickSuggestions": {
+    "strings": true
+  }
+}
